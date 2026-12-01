@@ -7,6 +7,7 @@ import ErdosLean.Erdos1054
 import ErdosLean.Erdos1167
 import ErdosLean.Erdos1180
 import ErdosLean.Erdos367OddR5
+import ErdosLean.Erdos367EvenR
 
 /-!
 # ErdosLean
