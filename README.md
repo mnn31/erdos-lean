@@ -104,3 +104,5 @@ import ErdosLean
 
 Apache-2.0, see `LICENSE`. The vendored sieve code in `Erdos1054.lean` and the Glibichuk
 formalisation in `Erdos1180.lean` come from Apache-2.0 projects, as noted above.
+
+- `ErdosLean/Erdos367OddR5.lean`: Erdős 367, lower bounds for products of r-full parts (r = 3: 3/2, r = 5: 5/4, odd r >= 5).
