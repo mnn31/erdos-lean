@@ -104,3 +104,6 @@ import ErdosLean
 
 Apache-2.0, see `LICENSE`. The vendored sieve code in `Erdos1054.lean` and the Glibichuk
 formalisation in `Erdos1180.lean` come from Apache-2.0 projects, as noted above.
+
+- `ErdosLean/Erdos866.lean`: Erdős 866, lower exponent 2/3 for g_7, h_7, g_8, h_8.
+- `ErdosLean/Erdos866G10.lean`: Erdős 866, lower exponent 3/4 for g_10, h_10, g_11, h_11.

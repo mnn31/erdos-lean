@@ -6,6 +6,8 @@ import ErdosLean.Erdos919
 import ErdosLean.Erdos1054
 import ErdosLean.Erdos1167
 import ErdosLean.Erdos1180
+import ErdosLean.Erdos866
+import ErdosLean.Erdos866G10
 
 /-!
 # ErdosLean
